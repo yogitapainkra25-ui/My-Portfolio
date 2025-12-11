@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Portal</title>
+
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background-color: #f9f9f9;
+    }
+
+    header {
+      background-color: #0077cc;
+      color: white;
+      text-align: center;
+      padding: 15px 0;
+    }
+
+    nav {
+      background-color: #eee;
+      text-align: center;
+      padding: 10px;
+    }
+
+    nav a {
+      text-decoration: none;
+      color: #0077cc;
+      margin: 0 15px;
+      font-weight: bold;
+    }
+
+    nav a:hover {
+      color: #005999;
+    }
+
+    section {
+      background-color: white;
+      margin: 20px auto;
+      padding: 20px;
+      width: 80%;
+      border-radius: 10px;
+      box-shadow: 0 0 5px rgba(0,0,0,0.1);
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+    }
+
+    th, td {
+      border: 1px solid #ccc;
+      padding: 8px;
+      text-align: center;
+    }
+
+    th {
+      background-color: #f0f0f0;
+    }
+
+    footer {
+      text-align: center;
+      background-color: #0077cc;
+      color: white;
+      padding: 10px 0;
+      margin-top: 20px;
+    }
+
+    input, textarea, select {
+      width: 100%;
+      padding: 8px;
+      margin: 8px 0;
+      border-radius: 5px;
+      border: 1px solid #ccc;
+    }
+
+    input[type="submit"] {
+      background-color: #0077cc;
+      color: white;
+      border: none;
+      cursor: pointer;
+    }
+
+    input[type="submit"]:hover {
+      background-color: #005999;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Student Portal</h1>
+  </header>
+
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#profile">Profile</a>
+    <a href="#courses">Courses</a>
+    <a href="#grades">Grades</a>
+    <a href="#feedback">Feedback</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <section id="home">
+    <h2>Welcome to the Student Portal</h2>
+    <p>This portal helps students check their profile, enrolled courses, grades, and submit feedback easily.</p>
+  </section>
+
+  <section id="profile">
+    <h2>Profile</h2>
+    <img src="profile.png" alt="Profile Picture" style="border-radius:50%;">
+    <p><strong>Name:</strong> Yogita Painkra</p>
+    <p><strong>Course:</strong> Programming at NavGurukul</p>
+    <p><strong>Hobbies:</strong> Coding, Reading, and Helping Others</p>
+  </section>
+
+  <section id="courses">
+    <h2>Courses</h2>
+    <ul>
+      <li>HTML Basics</li>
+      <li>CSS Fundamentals</li>
+      <li>JavaScript Basics</li>
+    </ul>
+  </section>
+
+    <section id="grades">
+    <h2>Grades Table</h2>
+    <table>
+      <tr>
+        <th>Course</th>
+        <th>Grade</th>
+      </tr>
+      <tr>
+        <td>HTML Basics</td>
+        <td>A</td>
+      </tr>
+      <tr>
+        <td>CSS Fundamentals</td>
+        <td>B+</td>
+      </tr>
+      <tr>
+        <td>JavaScript Basics</td>
+        <td>A</td>
+      </tr>
+    </table>
+  </section>
+
+  <section id="feedback">
+    <h2>Feedback Form</h2>
+    <form>
+      <label>Your Name:</label>
+      <input type="text" name="name" placeholder="Enter your name" required>
+
+      <label>Email:</label>
+      <input type="email" name="email" placeholder="Enter your email" required>
+
+      <label>Feedback:</label>
+      <textarea rows="4" placeholder="Write your feedback here..." required></textarea>
+
+      <input type="submit" value="Submit">
+    </form>
+  </section>
+
+  <section id="contact">
+    <h2>Contact Us</h2>
+    <p><strong>Email:</strong> <a href="yogitapainkra25@navgurukul.org">yogitapainkra25@navgurukul.org</a></p>
+    <p><strong>Phone:</strong> <a href="tel:+917999491874">+91 7999491874</a></p>
+    <p><strong>Address:</strong> NavGurukul Jashpur Campus, Chhattisgarh, India</p>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Student Portal | All Rights Reserved</p>
+  </footer>
+
+</body>
+</html>
